@@ -221,3 +221,44 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS filesystem artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+__MACOSX/
+
+# Windows filesystem artifacts
+Thumbs.db
+Desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# CQCopy local runtime files
+/models/
+/recordings/
+/transcripts/
+/logs/
+/data/
+/config.local.json
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Local AI model weights
+*.cact
+*.onnx
+*.safetensors
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
