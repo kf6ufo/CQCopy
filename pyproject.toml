@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cqcopy"
+version = "0.1.0a1"
+description = "Local radio speech recognition and phonetic callsign interpretation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{name = "CQCopy contributors"}]
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "soundfile>=0.12,<1"]
+
+[project.optional-dependencies]
+speech = ["faster-whisper>=1.2,<2", "huggingface-hub>=0.24,<3"]
+live = ["sounddevice>=0.5,<0.6"]
+benchmark = ["psutil>=5.9,<8"]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1", "build>=1,<2"]
+
+[project.scripts]
+cqcopy = "cqcopy.cli:main"
+
+[project.urls]
+Repository = "https://github.com/kf6ufo/CQCopy"
+Issues = "https://github.com/kf6ufo/CQCopy/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

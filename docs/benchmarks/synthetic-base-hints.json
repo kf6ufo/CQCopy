@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "timestamp_utc": "2026-11-29T00:01:39.184Z",
+  "cqcopy_version": "0.1.0a1",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "processor": "",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.1",
+    "onnxruntime": "1.32.0",
+    "psutil": "7.2.2"
+  },
+  "engine": {
+    "name": "faster-whisper",
+    "version": "1.2.1",
+    "model": "base.en",
+    "model_path": "/workspace/scratch/00f96bddfec1/model-cache/models--Systran--faster-whisper-base.en/snapshots/3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+    "model_revision": "3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+    "device": "cpu",
+    "compute_type": "int8",
+    "threads": 4,
+    "beam_size": 5,
+    "vad": true,
+    "language": "en",
+    "condition_on_previous_text": false,
+    "telemetry_disabled": true,
+    "radio_vocabulary": true,
+    "prompt": "Radio voice traffic in English. Spoken letters use the phonetic alphabet.",
+    "hotwords": "Alpha Alfa Bravo Charlie Delta Echo Foxtrot Golf Hotel India Juliet Juliett Kilo Lima Mike November Oscar Papa Quebec Romeo Sierra Tango Uniform Victor Whiskey Xray Yankee Zulu Zero One Two Three Four Five Six Seven Eight Nine Niner CQ QRZ QSL"
+  },
+  "configuration": {
+    "preprocessing": "raw",
+    "channel": null,
+    "fuzzy": true
+  },
+  "model_load_seconds": 1.8677,
+  "wall_seconds": 20.0161,
+  "cpu_seconds": 73.68,
+  "peak_process_rss_mb_sampled": 483.1,
+  "summary": {
+    "clips": 10,
+    "matched_callsigns": 5,
+    "missed_callsigns": 2,
+    "false_detections": 1,
+    "exact_callsign_recall": 0.7142857142857143,
+    "callsign_precision": 0.8333333333333334,
+    "exact_clip_match_rate": 0.8,
+    "median_time_to_display_ms": 1982.531
+  },
+  "clips": [
+    {
+      "expected": [
+        "KF6UFO"
+      ],
+      "detected": [
+        "KF6UFO"
+      ],
+      "matched": [
+        "KF6UFO"
+      ],
+      "missed": [],
+      "false_detections": [],
+      "exact_clip_match": true,
+      "id": "kf6ufo-nato",
+      "path": "kf6ufo-nato.wav",
+      "provenance": "Locally synthesized project test text; FFmpeg/Flite slt.",
+      "kind": "synthetic_speech",
+      "sha256": "0833c0cfd711b24543abd6a26f704e6f6406054c50217cd5692a3477fa77482f",
+      "transcript": "CQ CQ, Kilo Foxtrot Six Uniform Foxtrot Oscar Calling CQ Thank you. F-A-S-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S",
+      "audio_seconds": 7.36,
+      "time_to_display_ms": 4792.769,
+      "cpu_seconds": 16.96,
+      "real_time_factor": 0.6512
+    },
+    {
+      "expected": [
+        "W1AW"
+      ],
+      "detected": [
+        "W1AW"
+      ],
+      "matched": [
+        "W1AW"
+      ],
+      "missed": [],
+      "false_detections": [],
+      "exact_clip_match": true,
+      "id": "w1aw",
+      "path": "w1aw.wav",
+      "provenance": "Locally synthesized project test text; FFmpeg/Flite slt.",
+      "kind": "synthetic_speech",
+      "sha256": "bdf3764d2d7ec91c94073defc83710ab1d1fcd7f9abbdad82e7c21382906ca07",
+      "transcript": "CQ, Whiskey One Alpha Whiskey, Whiskey One Alpha Whiskey. Aye! Aye! Aye!",
+      "audio_seconds": 5.74,
+      "time_to_display_ms": 1401.453,
+      "cpu_seconds": 5.97,
+      "real_time_factor": 0.2442
+    },
+    {
+      "expected": [
+        "3D2USU"
+      ],
+      "detected": [
+        "3D2USU"
+      ],
+      "matched": [
+        "3D2USU"
+      ],
+      "missed": [],
+      "false_detections": [],
+      "exact_clip_match": true,
+      "id": "3d2usu",
+      "path": "3d2usu.wav",
+      "provenance": "Locally synthesized project test text; FFmpeg/Flite slt.",
+      "kind": "synthetic_speech",
+      "sha256": "9d1ed8e1ae587cacc26f56e01b43c7aac6f4d0e5cc7a5eb59a2624cd966264b3",
+      "transcript": "CQ, Three Delta Two Uniform Sierra Uniform Three Delta Two Uniform Sierra Uniform Buy Me Xray Yankee Zulu Zero Subs by www.zeor.co.uk",
+      "audio_seconds": 7.85,
+      "time_to_display_ms": 2693.832,
+      "cpu_seconds": 10.72,
+      "real_time_factor": 0.3432
+    },
+    {
+      "expected": [
+        "VK3ABC"
+      ],
+      "detected": [],
+      "matched": [],
+      "missed": [
+        "VK3ABC"
+      ],
+      "false_detections": [],
+      "exact_clip_match": false,
+      "id": "vk3abc-variants",
+      "path": "vk3abc-variants.wav",
+      "provenance": "Locally synthesized project test text; FFmpeg/Flite slt.",
+      "kind": "synthetic_speech",
+      "sha256": "9cb2dc71477d3caa8bb46467eb73ea55ccca38204da14a34c328a9632651da81",
+      "transcript": "CQ, Victor Kilo 3 America Boston, Canada Victor Kilo 3 America Boston, Canada Kilo Xray Yankee Zulu Zero One Two Three Four Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five Five",
+      "audio_seconds": 7.46,
+      "time_to_display_ms": 2654.121,
+      "cpu_seconds": 10.42,
+      "real_time_factor": 0.3558
+    },
+    {
+      "expected": [
+        "K7ABC",
+        "W1AW"
+      ],
+      "detected": [
+        "K7ABC",
+        "W1AW"
+      ],
+      "matched": [
+        "K7ABC",
+        "W1AW"
+      ],
+      "missed": [],
+      "false_detections": [],
+      "exact_clip_match": true,
+      "id": "two-stations",
+      "path": "two-stations.wav",
+      "provenance": "Locally synthesized project test text; FFmpeg/Flite slt.",
+      "kind": "synthetic_speech",
+      "sha256": "334262babe8857128ba8be100d9ebb7350769e29c73f64ad7e28145142c77bbd",
+      "transcript": "Whiskey One Alpha Whiskey, this is Kilo Seven Alpha Bravo Charlie. Aye Charlie. Aye Aye",
+      "audio_seconds": 5.565,
+      "time_to_display_ms": 1714.801,
+      "cpu_seconds": 6.92,
+      "real_time_factor": 0.3081
+    },
+    {
+      "expected": [
+        "KF6UFO"
+      ],
+      "detected": [
+        "KF6U"
+      ],
+      "matched": [],
+      "missed": [
+        "KF6UFO"
+      ],
+      "false_detections": [
+        "KF6U"
+      ],
+      "exact_clip_match": false,
+      "id": "kf6ufo-variants",
+      "path": "kf6ufo-variants.wav",
+      "provenance": "Locally synthesized project test text; FFmpeg/Flite slt.",
+      "kind": "synthetic_speech",
+      "sha256": "a7a168b253392f0a35e87043fecf2067b2d0735f820d2f94ed2b68c2b384dbf3",
+      "transcript": "CQ, Kilo Foxtrot Six United Florid, Ontario. Radio F-A-S-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S-A-S",
+      "audio_seconds": 5.44,
+      "time_to_display_ms": 2250.261,
+      "cpu_seconds": 9.16,
+      "real_time_factor": 0.4137
+    },
+    {
+      "expected": [],
+      "detected": [],
+      "matched": [],
+      "missed": [],
+      "false_detections": [],
+      "exact_clip_match": true,
+      "id": "ordinary-speech",
+      "path": "ordinary-speech.wav",
+      "provenance": "Locally synthesized project test text; FFmpeg/Flite slt.",
+      "kind": "synthetic_speech",
+      "sha256": "74db2bf7d183cc25b0e499748777a4d8fe99565203ae92a6c71205e4094db67a",
+      "transcript": "The weather is clear today. Thank you for the report. You are five nine into Colorado. Rado YO! Zulu Zulu Zulu",
+      "audio_seconds": 6.825,
+      "time_to_display_ms": 2578.451,
+      "cpu_seconds": 9.89,
+      "real_time_factor": 0.3778
+    },
+    {
+      "expected": [],
+      "detected": [],
+      "matched": [],
+      "missed": [],
+      "false_detections": [],
+      "exact_clip_match": true,
+      "id": "silence",
+      "path": "silence.wav",
+      "provenance": "Generated zeros/NumPy RNG seed 42.",
+      "kind": "synthetic_negative",
+      "sha256": "27cb785df0cedf3e8136cf6893ae9a93a7220efc0420bd3e03dfc1c367f29638",
+      "transcript": "",
+      "audio_seconds": 5.0,
+      "time_to_display_ms": 7.391,
+      "cpu_seconds": 0.01,
+      "real_time_factor": 0.0015
+    },
+    {
+      "expected": [],
+      "detected": [],
+      "matched": [],
+      "missed": [],
+      "false_detections": [],
+      "exact_clip_match": true,
+      "id": "white-noise",
+      "path": "white-noise.wav",
+      "provenance": "Generated zeros/NumPy RNG seed 42.",
+      "kind": "synthetic_negative",
+      "sha256": "d9a67be1d2bed8431c5854bbf2cf9ea962b1fb9c34dedaba4ac5304415f24bdf",
+      "transcript": "",
+      "audio_seconds": 5.0,
+      "time_to_display_ms": 16.709,
+      "cpu_seconds": 0.02,
+      "real_time_factor": 0.0033
+    },
+    {
+      "expected": [],
+      "detected": [],
+      "matched": [],
+      "missed": [],
+      "false_detections": [],
+      "exact_clip_match": true,
+      "id": "bandlimited-noise",
+      "path": "bandlimited-noise.wav",
+      "provenance": "Generated zeros/NumPy RNG seed 42.",
+      "kind": "synthetic_negative",
+      "sha256": "48d0da638d9cb7ca1c132d0811185393615a72b1fde3f06cb5fbb01afb08996f",
+      "transcript": "",
+      "audio_seconds": 5.0,
+      "time_to_display_ms": 17.207,
+      "cpu_seconds": 0.02,
+      "real_time_factor": 0.0034
+    }
+  ]
+}
