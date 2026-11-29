@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.wav binary
+# Preserve the handoff's intentional Markdown hard line breaks.
+docs/CQCopy_Project_Handoff.md whitespace=-blank-at-eol
